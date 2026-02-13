@@ -1,0 +1,11 @@
+[MESSAGES CONTROL]
+disable =
+    trailing-whitespace,
+    consider-iterating-dictionary,
+    import-error,
+    missing-function-docstring,
+    line-too-long,
+    wrong-import-position,
+    wrong-import-order,
+    too-many-arguments,
+    consider-using-dict-items,
